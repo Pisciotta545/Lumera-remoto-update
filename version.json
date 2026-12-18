@@ -1,5 +1,5 @@
 {
-  "version": "1.1.8",
-  "url": "https://github.com/Pisciotta545/Lumera-remoto-update/releases/download/android/LumeraPresent-v1.1.8.apk",
-  "notas": "• Canciones: la playlist ahora tiene grupos (por ejemplo «Domingo», «Jóvenes»); tu lista de antes quedó en «General».\n• Nuevo «Cargar con IA»: pegás la lista de canciones que te mandaron y la IA la carga sola en la playlist; las que no están en la biblioteca les busca la letra en internet.\n• Nuevo «Mandar a la PC»: elegís a qué grupo de la playlist de la PC mandarla (o creás uno). Necesita Lumera Present 2.3.9."
+  "version": "1.1.9",
+  "url": "https://github.com/Pisciotta545/Lumera-remoto-update/releases/download/android/LumeraPresent-v1.1.9.apk",
+  "notas": "• Control remoto: un toque ya no se ejecuta dos veces en la PC cuando el Wi-Fi anda lento (por ejemplo, «siguiente» avanzaba dos). Necesita Lumera Present 2.5.3 en la PC; con una PC sin actualizar todo sigue funcionando como antes."
 }
